@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-label="live-wallpaper-craft 4-stage pipeline diagram (dark mode)">
+  <rect x="0" y="0" width="840" height="272" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header label -->
+  <text x="24" y="30" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="0.8">NATIVE 4K MACOS LIVE WALLPAPER PIPELINE · LOCK SCREEN + CONTINUOUS DESKTOP</text>
+
+  <!-- Card 1: Forensics -->
+  <g transform="translate(24,48)">
+    <rect width="178" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="14" y="14" width="66" height="20" rx="10" fill="#38bdf8" fill-opacity="0.16"/>
+    <text x="24" y="28" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600">STAGE 01</text>
+    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700">Forensics</text>
+    <text x="14" y="84" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">analyze-reference.py</text>
+    <text x="14" y="103" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">FFT loop period</text>
+    <text x="14" y="122" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">exact RGB + fonts</text>
+    <text x="14" y="141" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">1x overlay verify</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M206 125 H223 M218 120 L224 125 L218 130" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 2: 4K Vector -->
+  <g transform="translate(228,48)">
+    <rect width="178" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="14" y="14" width="66" height="20" rx="10" fill="#34d399" fill-opacity="0.16"/>
+    <text x="24" y="28" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600">STAGE 02</text>
+    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700">4K Vector</text>
+    <text x="14" y="84" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">CoreGraphics + Text</text>
+    <text x="14" y="103" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">3840x2400 &amp; 2160</text>
+    <text x="14" y="122" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">tight-patch ~150x</text>
+    <text x="14" y="141" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">exact BT.709 color</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M410 125 H428 M423 120 L429 125 L423 130" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 3: Lock Screen Aerial -->
+  <g transform="translate(433,48)">
+    <rect width="178" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="14" y="14" width="66" height="20" rx="10" fill="#fbbf24" fill-opacity="0.16"/>
+    <text x="24" y="28" fill="#fbbf24" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600">STAGE 03</text>
+    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700">Lock Screen</text>
+    <text x="14" y="84" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">encode-aerial.py</text>
+    <text x="14" y="103" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">10-bit HEVC 240fps</text>
+    <text x="14" y="122" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Core Media passthru</text>
+    <text x="14" y="141" fill="#fbbf24" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">xattr + APFS backup</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M615 125 H633 M628 120 L634 125 L628 130" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 4: Live Desktop -->
+  <g transform="translate(638,48)">
+    <rect width="178" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="14" y="14" width="66" height="20" rx="10" fill="#c084fc" fill-opacity="0.16"/>
+    <text x="24" y="28" fill="#c084fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600">STAGE 04</text>
+    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700">Live Desktop</text>
+    <text x="14" y="84" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">build-desktop-app.sh</text>
+    <text x="14" y="103" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Swift arm64 (96 KB)</text>
+    <text x="14" y="122" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">layer -2147483623</text>
+    <text x="14" y="141" fill="#c084fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">auto-pause on sleep</text>
+  </g>
+
+  <!-- Bottom architecture summary bar -->
+  <rect x="24" y="218" width="792" height="34" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="40" cy="235" r="4" fill="#fbbf24"/>
+  <text x="52" y="239" fill="#f0f6fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Lock Screen: macOS Native Aerial (240fps HEVC)</text>
+  <line x1="418" y1="226" x2="418" y2="244" stroke="#30363d" stroke-width="1"/>
+  <circle cx="436" cy="235" r="4" fill="#c084fc"/>
+  <text x="448" y="239" fill="#f0f6fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Main Desktop: Native Swift AVPlayerLayer (60fps)</text>
+</svg>
