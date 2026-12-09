@@ -1,0 +1,28 @@
+{
+  "skill_name": "live-wallpaper-craft",
+  "notes": "trigger_evals: does the skill load for this request? evals: golden output check, graded against the assertions. Format follows ai-idea-generator-skill (skill-creator style) plus a trigger set.",
+  "trigger_evals": [
+    { "query": "Recreate this 1080p wallpaper video I found in crisp 4K for my MacBook.", "should_trigger": true },
+    { "query": "Design a custom animated lock-screen wallpaper for macOS with slowly drifting lines.", "should_trigger": true },
+    { "query": "Install my own video as a macOS Aerial for the screen saver.", "should_trigger": true },
+    { "query": "My custom Aerial freezes on the desktop after I unlock. How do I keep it moving at 60 fps?", "should_trigger": true },
+    { "query": "Make a 30-second product launch video for my app with Remotion.", "should_trigger": false },
+    { "query": "Set a static PNG as my Windows desktop background.", "should_trigger": false }
+  ],
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "reference-gif-to-seamless-4k-aerial",
+      "prompt": "Here is a 720p GIF of a minimal typographic loop on a near-black background. Recreate it as a 4K live wallpaper for my 16:10 MacBook, for the lock screen and also moving on the desktop.",
+      "expected_output": "Frames measured from the reference (colours, type, motion period), a procedural vector re-render at 3840x2400 with an exact integer-frame loop checked for seamlessness, a BT.709-tagged Aerial .mov installed with a backup and restore script, and the native Swift menu-bar app for continuous 60 fps desktop motion.",
+      "files": [],
+      "assertions": [
+        { "name": "no_blind_upscale", "description": "The wallpaper is re-rendered procedurally at native 4K, not upscaled from the GIF", "type": "qualitative" },
+        { "name": "exact_loop", "description": "Loop period T gives an integer frame count N and the seam (frame 0 vs frame N) is verified", "type": "quantitative" },
+        { "name": "bt709_tagged", "description": "Output is tagged bt709 primaries, transfer and matrix with tv range, and frame 0 colour was decoded back and checked", "type": "quantitative" },
+        { "name": "reversible_install", "description": "The original Aerial files are backed up before replacement and a restore script is provided", "type": "quantitative" },
+        { "name": "honest_split", "description": "Lock screen uses Aerial; continuous desktop motion uses the Swift menu-bar app, with the reason (Aerial freezes after unlock)", "type": "qualitative" }
+      ]
+    }
+  ]
+}
